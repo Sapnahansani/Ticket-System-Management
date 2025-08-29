@@ -18,8 +18,5 @@
     <li>Sort tickets by price</li>
     <li>Print ticket information and total price</li>
   </ul>
-
-  <h2>⚠️ License:</h2>
-  <p>No License</p>
 </body>
 </html>
